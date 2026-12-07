@@ -99,4 +99,4 @@ skills/plane-sheet-fea/SKILL.md   给 agent 加载的 skill 定义
 - 厚度统一：应力 ≈ 1/t、位移 ≈ 1/t，可先按 4 mm 算再线性换算。
 
 ## 许可
-内部工具，随仓库分发。
+MIT License（见 [LICENSE](LICENSE)）。
