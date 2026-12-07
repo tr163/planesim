@@ -1,0 +1,6 @@
+numpy
+scipy
+shapely>=2.0
+ezdxf>=1.1
+triangle
+matplotlib
