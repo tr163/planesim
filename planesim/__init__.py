@@ -8,11 +8,11 @@ from .materials import MATERIALS, get_material
 from .geometry import read_dxf, auto_supports
 from .mesh import mesh
 from .fea import solve, make_field, run_case
-from . import dxfio, topo, plotting
+from . import dxfio, topo, plotting, plate
 
 __all__ = [
     "MATERIALS", "get_material",
     "read_dxf", "auto_supports",
     "mesh", "solve", "make_field", "run_case",
-    "dxfio", "topo", "plotting",
+    "dxfio", "topo", "plotting", "plate",
 ]
